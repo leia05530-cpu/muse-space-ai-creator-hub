@@ -1,0 +1,8 @@
+{
+  "description": "面向所有创作者的通用 AI 创作中枢：24 个模块整合选题、创作流水线、视频策划、数据复盘与日常指挥，首次打开填自己的定位即可用，数据只存自己的空间。",
+  "entry": "client/dist/index.html",
+  "name": "AI 创作中枢",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ai-creator-hub"
+}
